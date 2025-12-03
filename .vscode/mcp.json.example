@@ -1,0 +1,16 @@
+{
+	"servers": {
+		"atlassian": {
+			"command": "C:\\Program Files\\nodejs\\node.exe",
+			"args": [
+				"C:\\Users\\YourUsername\\AppData\\Roaming\\npm\\node_modules\\@aashari\\mcp-server-atlassian-jira\\dist\\index.js"
+			],
+			"env": {
+				"ATLASSIAN_URL": "https://your-company.atlassian.net",
+				"ATLASSIAN_EMAIL": "your-email@example.com",
+				"ATLASSIAN_API_TOKEN": "YOUR_API_TOKEN_HERE"
+			}
+		}
+	},
+	"inputs": []
+}
